@@ -1,0 +1,12 @@
+# Python build & extraction scripts (local dev only)
+__pycache__/
+*.py
+*.pyc
+extracted_text/
+data/theory_ch*.js
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
